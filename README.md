@@ -165,8 +165,4 @@ Sekarang, buka `http://127.0.0.1:8000` di browser Anda.
 
 ---
 
-## Tentang Saya
-
--   **Nama:** [Nama Anda]
--   **Email:** [email@anda.com]
--   **GitHub:** [https://github.com/username]
+##                               SEMANGAT
